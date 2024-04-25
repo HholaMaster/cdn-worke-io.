@@ -75,6 +75,7 @@ function WorkeSubmissionHandling(event, form_id, env) {
     form_id: formProps.form_id,
     organisation: formProps.organisation_id,
     form_payload: form_field_data_payload,
+    source_url: window.location.href
   };
 
   fetch("https://" + env + ".worke.io/form_builder/submit_form/", {
