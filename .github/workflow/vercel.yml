@@ -1,0 +1,17 @@
+name: Run Curl Request
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  curl_request_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+
+      - name: Run Curl GET Request
+        run: |
+          curl -X GET https://api.vercel.com/v1/integrations/deploy/prj_21erX6UqbltVhClwxylUECQSXt93/soukapCm8o
