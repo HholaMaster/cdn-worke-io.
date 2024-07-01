@@ -78,7 +78,7 @@ function WorkeSubmissionHandling(event, form_id, env) {
     };
 
 
-    fetch("https://" + env + ".worke.io/form_builder/submit_form/", {
+    fetch("https://" + env + ".brexa.ai/form_builder/submit_form/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(temp_submit),
