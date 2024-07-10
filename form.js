@@ -64,7 +64,7 @@ function WorkeSubmissionHandling(event, form_id, env) {
 
             form_field_data_payload[field_id] = {
                 key: dataKey,
-                value: value,
+                value: value ? value : "",
                 name: name ? name : formLabelArray[ele[0]],
             };
         }
