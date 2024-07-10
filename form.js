@@ -191,7 +191,7 @@ function removeValidationMessage(form_id) {
     }
 }
 
-async function onFileUpload(e, field_id, form_id) {
+async function onFileUpload(e, field_id, form_id,env) {
     const fileInput = document.getElementById(field_id);
     const file = fileInput.files[0];
 
@@ -216,7 +216,7 @@ async function onFileUpload(e, field_id, form_id) {
         submitButton.style.backgroundColor = "gray";
         try {
             const response = await fetch(
-                `https://stagemessagingapi.worke.io/api/v1/fileService/uploadFiles`,
+                "https://" + env + ".brexa.ai/files",
                 {
                     method: "POST",
                     body: formData,
