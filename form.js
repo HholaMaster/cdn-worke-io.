@@ -1140,6 +1140,9 @@ class CountryCodeSelect {
             option.value = country.code;
             option.textContent = `${country.name} (${country.code})`;
             this.select.appendChild(option);
+             if (country.code === '+91') {
+                option.selected = true;
+              }
         }
     }
 }
