@@ -1752,6 +1752,432 @@ for (const selectElement of currencySelectElements) {
     countryCodeSelect.populateSelect();
 }
 
+const time_zone_json = [
+    {
+      "name": "Canada",
+      "countries": [
+        {
+          "name": "Pacific Time - US & Canada",
+          "timezone": "America/Vancouver"
+        },
+        {
+          "name": "Mountain Time - US & Canada",
+          "timezone": "America/Denver"
+        },
+        {
+          "name": "Central Time - US & Canada",
+          "timezone": "America/Chicago"
+        },
+        {
+          "name": "Eastern Time - US & Canada",
+          "timezone": "America/New_York"
+        },
+        {
+          "name": "Alaska Time",
+          "timezone": "America/Anchorage"
+        },
+        {
+          "name": "Arizona, Yukon Time",
+          "timezone": "America/Phoenix"
+        },
+        {
+          "name": "Newfoundland Time",
+          "timezone": "America/St_Johns"
+        },
+        {
+          "name": "Hawaii Time",
+          "timezone": "Pacific/Honolulu"
+        }
+      ]
+    },
+    {
+      "name": "America",
+      "countries": [
+        {
+          "name": "America/Adak",
+          "timezone": "America/Adak"
+        },
+        {
+          "name": "Buenos Aires Time",
+          "timezone": "America/Argentina/Buenos_Aires"
+        },
+        {
+          "name": "Asuncion Time",
+          "timezone": "America/Asuncion"
+        },
+        {
+          "name": "Bogota, Jamaica, Lima Time",
+          "timezone": "America/Bogota"
+        },
+        {
+          "name": "America/Campo Grande",
+          "timezone": "America/Campo_Grande"
+        },
+        {
+          "name": "Caracas Time",
+          "timezone": "America/Caracas"
+        },
+        {
+          "name": "America/Godthab",
+          "timezone": "America/Godthab"
+        },
+        {
+          "name": "Atlantic Time",
+          "timezone": "America/Halifax"
+        },
+        {
+          "name": "Saskatchewan, Guatemala, Costa Rica Time",
+          "timezone": "America/Guatemala"
+        },
+        {
+          "name": "America/Havana",
+          "timezone": "America/Havana"
+        },
+        {
+          "name": "America/Mazatlan",
+          "timezone": "America/Mazatlan"
+        },
+        {
+          "name": "Mexico City Time",
+          "timezone": "America/Mexico_City"
+        },
+        {
+          "name": "Montevideo Time",
+          "timezone": "America/Montevideo"
+        },
+        {
+          "name": "America/Miquelon",
+          "timezone": "America/Miquelon"
+        },
+        {
+          "name": "America/Noronha",
+          "timezone": "America/Noronha"
+        },
+        {
+          "name": "Santiago Time",
+          "timezone": "America/Santiago"
+        },
+        {
+          "name": "America/Santa Isabel",
+          "timezone": "America/Santa_Isabel"
+        },
+        {
+          "name": "Atlantic Standard Time",
+          "timezone": "America/Barbados"
+        },
+        {
+          "name": "Brasilia Time",
+          "timezone": "America/Sao_Paulo"
+        }
+      ]
+    },
+    {
+      "name": "Africa",
+      "countries": [
+        {
+          "name": "Africa/Cairo",
+          "timezone": "Africa/Cairo"
+        },
+        {
+          "name": "Central Africa Time",
+          "timezone": "Africa/Khartoum"
+        },
+        {
+          "name": "West Africa Time",
+          "timezone": "Africa/Lagos"
+        },
+        {
+          "name": "Africa/Windhoek",
+          "timezone": "Africa/Windhoek"
+        }
+      ]
+    },
+    {
+      "name": "Asia",
+      "countries": [
+        {
+          "name": "Jordan Time",
+          "timezone": "Asia/Amman"
+        },
+        {
+          "name": "Baghdad, East Africa Time",
+          "timezone": "Asia/Baghdad"
+        },
+        {
+          "name": "Asia/Baku",
+          "timezone": "Asia/Baku"
+        },
+        {
+          "name": "Lebanon Time",
+          "timezone": "Asia/Beirut"
+        },
+        {
+          "name": "Syria Time",
+          "timezone": "Asia/Damascus"
+        },
+        {
+          "name": "Asia/Dhaka",
+          "timezone": "Asia/Dhaka"
+        },
+        {
+          "name": "Dubai Time",
+          "timezone": "Asia/Dubai"
+        },
+        {
+          "name": "Asia/Gaza",
+          "timezone": "Asia/Gaza"
+        },
+        {
+          "name": "Asia/Irkutsk",
+          "timezone": "Asia/Irkutsk"
+        },
+        {
+          "name": "Indochina Time",
+          "timezone": "Asia/Bangkok"
+        },
+        {
+          "name": "Israel Time",
+          "timezone": "Asia/Jerusalem"
+        },
+        {
+          "name": "Kabul Time",
+          "timezone": "Asia/Kabul"
+        },
+        {
+          "name": "Pakistan, Maldives Time",
+          "timezone": "Asia/Karachi"
+        },
+        {
+          "name": "Kathmandu Time",
+          "timezone": "Asia/Kathmandu"
+        },
+        {
+          "name": "Krasnoyarsk Time",
+          "timezone": "Asia/Krasnoyarsk"
+        },
+        {
+          "name": "Asia/Omsk",
+          "timezone": "Asia/Omsk"
+        },
+        {
+          "name": "Asia/Rangoon",
+          "timezone": "Asia/Yangon"
+        },
+        {
+          "name": "China, Singapore, Perth",
+          "timezone": "Asia/Shanghai"
+        },
+        {
+          "name": "Tehran Time",
+          "timezone": "Asia/Tehran"
+        },
+        {
+          "name": "Japan, Korea Time",
+          "timezone": "Asia/Tokyo"
+        },
+        {
+          "name": "Asia/Vladivostok",
+          "timezone": "Asia/Vladivostok"
+        },
+        {
+          "name": "Asia/Yakutsk",
+          "timezone": "Asia/Yakutsk"
+        },
+        {
+          "name": "Yekaterinburg Time",
+          "timezone": "Asia/Yekaterinburg"
+        },
+        {
+          "name": "Asia/Yerevan",
+          "timezone": "Asia/Yerevan"
+        },
+        {
+          "name": "India Standard Time",
+          "timezone": "Asia/Kolkata"
+        }
+      ]
+    },
+    {
+      "name": "Atlantic",
+      "countries": [
+        {
+          "name": "Azores Time",
+          "timezone": "Atlantic/Azores"
+        },
+        {
+          "name": "Cape Verde Time",
+          "timezone": "Atlantic/Cape_Verde"
+        }
+      ]
+    },
+    {
+      "name": "Australia",
+      "countries": [
+        {
+          "name": "Adelaide Time",
+          "timezone": "Australia/Adelaide"
+        },
+        {
+          "name": "Brisbane Time",
+          "timezone": "Australia/Brisbane"
+        },
+        {
+          "name": "Australia/Darwin",
+          "timezone": "Australia/Darwin"
+        },
+        {
+          "name": "Australia/Eucla",
+          "timezone": "Australia/Eucla"
+        },
+        {
+          "name": "Australia/Lord Howe",
+          "timezone": "Australia/Lord_Howe"
+        },
+        {
+          "name": "Australia/Perth",
+          "timezone": "Australia/Perth"
+        },
+        {
+          "name": "Sydney, Melbourne Time",
+          "timezone": "Australia/Sydney"
+        }
+      ]
+    },
+    {
+      "name": "UTC",
+      "countries": [
+        {
+          "name": "UTC Time",
+          "timezone": "UTC"
+        }
+      ]
+    },
+    {
+      "name": "Europe",
+      "countries": [
+        {
+          "name": "Central European Time",
+          "timezone": "Europe/Berlin"
+        },
+        {
+          "name": "Eastern European Time",
+          "timezone": "Europe/Bucharest"
+        },
+        {
+          "name": "UK, Ireland, Lisbon Time",
+          "timezone": "Europe/London"
+        },
+        {
+          "name": "Minsk Time",
+          "timezone": "Europe/Minsk"
+        },
+        {
+          "name": "Moscow Time",
+          "timezone": "Europe/Moscow"
+        },
+        {
+          "name": "Turkey Time",
+          "timezone": "Europe/Istanbul"
+        }
+      ]
+    },
+    {
+      "name": "Pacific",
+      "countries": [
+        {
+          "name": "Pacific/Apia",
+          "timezone": "Pacific/Apia"
+        },
+        {
+          "name": "Auckland Time",
+          "timezone": "Pacific/Auckland"
+        },
+        {
+          "name": "Pacific/Chatham",
+          "timezone": "Pacific/Chatham"
+        },
+        {
+          "name": "Pacific/Easter",
+          "timezone": "Pacific/Easter"
+        },
+        {
+          "name": "Pacific/Fiji",
+          "timezone": "Pacific/Fiji"
+        },
+        {
+          "name": "Pacific/Gambier",
+          "timezone": "Pacific/Gambier"
+        },
+        {
+          "name": "Pacific/Kiritimati",
+          "timezone": "Pacific/Kiritimati"
+        },
+        {
+          "name": "Pacific/Majuro",
+          "timezone": "Pacific/Majuro"
+        },
+        {
+          "name": "Pacific/Marquesas",
+          "timezone": "Pacific/Marquesas"
+        },
+        {
+          "name": "Pacific/Norfolk",
+          "timezone": "Pacific/Norfolk"
+        },
+        {
+          "name": "Pacific/Noumea",
+          "timezone": "Pacific/Noumea"
+        },
+        {
+          "name": "Pacific/Pago Pago",
+          "timezone": "Pacific/Pago_Pago"
+        },
+        {
+          "name": "Pacific/Pitcairn",
+          "timezone": "Pacific/Pitcairn"
+        },
+        {
+          "name": "Pacific/Tarawa",
+          "timezone": "Pacific/Tarawa"
+        },
+        {
+          "name": "Pacific/Tongatapu",
+          "timezone": "Pacific/Tongatapu"
+        }
+      ]
+    }
+  ];
+
+class timezoneSelect {
+    constructor(selectElement, time_zone_json) {
+        this.select = selectElement;
+        this.time_zone_json = time_zone_json;
+    }
+
+    populateSelect() {
+        for (const region of this.time_zone_json) {
+            const optgroup = document.createElement("optgroup");
+            optgroup.label = region.name;
+            for (const country of region.countries) {
+                const option = document.createElement("option");
+                option.value = country.timezone;
+                option.textContent = country.name;
+                optgroup.appendChild(option);
+            }
+            this.select.appendChild(optgroup);
+        }
+    }
+}
+
+const timezoneSelectElements = document.querySelectorAll(
+    ".worke-time_zone-select"
+);
+
+for (const selectElement of timezoneSelectElements) {
+    const timezoneCodeSelect = new timezoneSelect(selectElement, time_zone_json);
+    timezoneCodeSelect.populateSelect();
+}
+
 class CountrySelect {
     constructor(selectElement, countryJson) {
         this.select = selectElement;
