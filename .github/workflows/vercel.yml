@@ -14,4 +14,4 @@ jobs:
 
       - name: Run Curl GET Request
         run: |
-          curl -X GET https://api.vercel.com/v1/integrations/deploy/prj_21erX6UqbltVhClwxylUECQSXt93/soukapCm8o
+          curl -X GET https://api.vercel.com/v1/integrations/deploy/prj_pJZzUnVswF9OnoZ277ijEWWfdMsP/pFBHbcpVZv

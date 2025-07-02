@@ -78,7 +78,7 @@ function WorkeSubmissionHandling(event, form_id, env) {
     };
 
 
-    fetch("https://" + env + ".brexa.ai/form_builder/submit_form/", {
+    fetch("https://" + env + ".ziif.com/form_builder/submit_form/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(temp_submit),
@@ -216,7 +216,7 @@ async function onFileUpload(e, field_id, form_id,env) {
         submitButton.style.backgroundColor = "gray";
         try {
             const response = await fetch(
-                "https://" + env + ".brexa.ai/files",
+                "https://" + env + ".ziif.com/files",
                 {
                     method: "POST",
                     body: formData,
